@@ -43,5 +43,3 @@ This repository contains my daily AI learning activities, assignments and practi
 
 ## Author
 Exploring AI with Python & Groq
-## Author
-Exploring AI with Python & Groq
