@@ -1,4 +1,3 @@
-
 # AI-Core
 
 ## About
@@ -41,6 +40,3 @@ This repository contains my daily AI-Core learning activities, assignments and p
 - Practiced API calls.
 - Learned how to get responses from an AI model.
 - Understood basic Transformer concepts.
-
-## Author
-My AI-Core Learning Journey
