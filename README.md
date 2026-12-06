@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # AI-Core
 
@@ -31,3 +32,7 @@ This repository contains my daily AI-Core learning activities, assignments and p
 
 ## Author
 My AI-Core Learning Journey
+=======
+# My-Portfolio
+My personal portfolio and projects. 
+>>>>>>> 31eecdceede98852474f70d7c03f52ba82943a40
