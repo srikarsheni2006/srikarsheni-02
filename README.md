@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 
 # AI-Core
 
@@ -19,20 +18,29 @@ This repository contains my daily AI-Core learning activities, assignments and p
 - Used two independent API calls.
 - Displayed both AI responses.
 
+### Day-03 - Groq Chat Integration
+- Integrated Groq AI with Python.
+- Created a chat interaction.
+- Received responses from the AI model.
+
+### Day-04 - Groq API Request and Transformer Explanation
+- Sent API requests using Python.
+- Used the Groq API.
+- Received AI responses.
+- Learned about Transformer architecture.
+
 ## Technologies Used
 - Python
 - Groq AI
 - VS Code
+- Requests API
 
 ## Learning Outcomes
 - Learned basic AI prompting.
 - Understood system prompts.
 - Practiced API calls.
 - Learned how to get responses from an AI model.
+- Understood basic Transformer concepts.
 
 ## Author
 My AI-Core Learning Journey
-=======
-# My-Portfolio
-My personal portfolio and projects. 
->>>>>>> 31eecdceede98852474f70d7c03f52ba82943a40
