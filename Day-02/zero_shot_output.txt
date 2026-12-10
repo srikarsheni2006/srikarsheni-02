@@ -1,0 +1,19 @@
+Ticket: I cannot login to my account
+Prediction: Account Access
+
+
+Ticket: I was charged twice
+Prediction: Billing
+
+
+Ticket: App crashes when uploading a file
+Prediction: Technical Issue
+
+
+Ticket: Please add dark mode
+Prediction: Feature Request
+
+
+Ticket: I want to cancel my subscription
+Prediction: Cancellation
+

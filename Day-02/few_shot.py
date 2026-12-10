@@ -44,3 +44,6 @@ for ticket in tickets:
     print("Ticket:", ticket)
     print("Prediction:", response.text())
     print("-" * 40)
+
+
+    
